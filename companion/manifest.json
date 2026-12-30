@@ -1,11 +1,13 @@
 {
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
 	"id": "nobe-omniscope",
 	"name": "nobe-omniscope",
-	"shortname": "NobeScope",
-	"description": "Nobe Omniscope Trigger for Companion",
-	"version": "2.0.0",
+	"shortname": "OmniScope",
+	"description": "Triggers channels in Nobe OmniScope",
+	"version": "0.0.0",
 	"license": "MIT",
-	"repository": "https://github.com/bitfocus/companion-module-nobe-omniscope",
+	"repository": "git+https://github.com/bitfocus/companion-module-nobe-omniscope.git",
 	"bugs": "https://github.com/bitfocus/companion-module-nobe-omniscope/issues",
 	"maintainers": [
 		{
@@ -13,18 +15,14 @@
 			"email": "contact@timeinpixels.com"
 		}
 	],
-	"legacyIds": [],
 	"runtime": {
-		"type": "node18",
+		"type": "node26",
 		"api": "nodejs-ipc",
-		"apiVersion": "1.13.0",
-		"entrypoint": "../main.js"
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
 	},
+	"legacyIds": [],
 	"manufacturer": "Nobe",
-	"products": [
-		"Omniscope"
-	],
-	"keywords": [
-		"Video"
-	]
+	"products": ["OmniScope"],
+	"keywords": ["Video", "Scopes"]
 }

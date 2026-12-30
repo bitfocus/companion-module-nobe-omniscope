@@ -1,22 +1,14 @@
-## Nobe Omniscope Control
+# Nobe OmniScope
 
-Triggers channels in Nobe Omniscope over websocket.
+Triggers channels in [Nobe OmniScope](https://timeinpixels.com/nobe-omniscope/) over a WebSocket connection.
 
-### Configuration
+## Configuration
 
-- `Target IP`: IP address of the machine running Nobe Omniscope.
-- `Target Port`: websocket port (default `4475`).
+- **Address**: the IP address or hostname of the computer that runs OmniScope.
+- **Port**: 4475 by default.
 
-### Action
+The module connects again by itself when OmniScope is started later or restarted.
 
-- `Trigger Channel`: Sends channel triggers `1-32` to Nobe Omniscope.
+## Actions
 
-### Connection behavior
-
-- Automatic reconnect is enabled.
-- If OmniScope starts after Companion, the module retries until it connects.
-- If OmniScope restarts or crashes, the module reconnects automatically.
-
-### Troubleshooting
-
-- If the connection editor shows `No config data loaded`, install dependencies with `npm install` in the module directory and restart Companion.
+- **Trigger Channel**: triggers channel 1 to 32

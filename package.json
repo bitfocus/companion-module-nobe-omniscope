@@ -1,17 +1,15 @@
 {
-	"name": "companion-module-nobe-omniscope",
+	"name": "nobe-omniscope",
 	"version": "2.0.0",
-	"description": "Nobe Omniscope Trigger for Companion",
-	"main": "main.js",
+	"main": "src/main.js",
+	"type": "module",
 	"scripts": {
-		"test": "node -e \"console.log('No tests configured')\""
+		"format": "prettier -w .",
+		"package": "companion-module-build",
+		"test": "node --test"
 	},
-	"type": "commonjs",
-	"license": "MIT",
-	"keywords": [
-		"Video"
-	],
 	"author": "theColourSpace",
+	"license": "MIT",
 	"homepage": "https://github.com/bitfocus/companion-module-nobe-omniscope#readme",
 	"bugs": {
 		"url": "https://github.com/bitfocus/companion-module-nobe-omniscope/issues"
@@ -20,8 +18,20 @@
 		"type": "git",
 		"url": "git+https://github.com/bitfocus/companion-module-nobe-omniscope.git"
 	},
+	"engines": {
+		"node": "^26",
+		"yarn": "^4"
+	},
 	"dependencies": {
-		"@companion-module/base": "^1.13.0",
-		"ws": "^8.18.0"
-	}
+		"@companion-module/base": "~2.2.2"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.2.2",
+		"prettier": "^3.9.9"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.18.1",
+	"contributors": [
+		"Time in Pixels <contact@timeinpixels.com>"
+	]
 }
