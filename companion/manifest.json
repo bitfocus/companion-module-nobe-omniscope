@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "nobe-omniscope",
+	"name": "nobe-omniscope",
+	"shortname": "OmniScope",
+	"description": "Triggers channels in Nobe OmniScope",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-nobe-omniscope.git",
+	"bugs": "https://github.com/bitfocus/companion-module-nobe-omniscope/issues",
+	"maintainers": [
+		{
+			"name": "Time in Pixels",
+			"email": "contact@timeinpixels.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Nobe",
+	"products": ["OmniScope"],
+	"keywords": ["Video", "Scopes"]
+}
